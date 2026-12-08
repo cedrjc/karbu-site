@@ -624,28 +624,50 @@ html:lang(de) .dl2-table td,html:lang(nl) .dl2-table td,html:lang(pt) .dl2-table
     </div>
   </div>
 </div>
-<!-- PAGE GALERIE -->
+<!-- PAGE GALERIE — 5.0 : onglets Fonctionnalités / Thèmes, carrousels, bascule Clair / Sombre -->
+<style>
+#page-galerie .gl-tabs{display:flex;gap:8px;margin:0 0 16px;flex-wrap:nowrap;align-items:center}
+#page-galerie .gl-tabs .cl-tab{--c:#1e293b}
+#page-galerie .gl-mode{margin-left:auto;--c:#1e293b;min-width:42px;padding:5px 10px!important;line-height:1.3}
+#page-galerie .gl-sec{margin:0 0 30px}
+#page-galerie .gl-intro{font-size:14px;color:#64748b;margin:0 0 18px;line-height:1.5}
+#page-galerie .gl-sec h3{font-size:18px;font-weight:800;margin:0 0 4px;display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+#page-galerie .gl-sec p{font-size:14px;color:#64748b;margin:0 0 6px;line-height:1.5}
+#page-galerie .gl-only{font-size:11px;font-weight:700;background:#eef2ff;color:#2563eb;border-radius:8px;padding:2px 8px}
+#page-galerie .gl-chips{display:flex;gap:6px;flex-wrap:wrap;margin:0 0 6px}
+#page-galerie .gl-chip{--c:#1e293b}
+/* téléphone : 8 thèmes sur 2 lignes de 4, cases de même largeur */
+@media (max-width:899px){#page-galerie .section div.gl-chips{display:grid;grid-template-columns:repeat(4,1fr)!important;gap:6px}
+#page-galerie .gl-chip{font-size:12px;padding:5px 2px;line-height:1.2;white-space:normal;min-height:32px}}
+/* ordinateur : de vrais onglets soulignés */
+@media (min-width:900px){#page-galerie .gl-chips{gap:0;border-bottom:1px solid #e2e8f0;flex-wrap:nowrap;margin-bottom:10px}
+#page-galerie .gl-chip{border:none;border-bottom:3px solid transparent;border-radius:0;background:none!important;color:#64748b;padding:10px 16px;font-size:14px;margin-bottom:-1px}
+#page-galerie .gl-chip.on{color:#1e293b;border-bottom-color:#1e293b}
+#page-galerie .gl-chip:hover{color:#1e293b}}
+.gl-car{position:relative}
+.gl-trk{display:flex;gap:6px;align-items:center;overflow-x:auto;overflow-y:hidden;scroll-snap-type:x mandatory;scrollbar-width:none;height:min(470px,calc(56vw / .46 + 20px));padding:10px 0;-webkit-mask:linear-gradient(90deg,transparent 0,#000 9%,#000 91%,transparent 100%);mask:linear-gradient(90deg,transparent 0,#000 9%,#000 91%,transparent 100%);touch-action:pan-x pan-y}
+.gl-trk::-webkit-scrollbar{display:none}
+.gl-it{flex:0 0 min(56vw,205px);aspect-ratio:.46;scroll-snap-align:center;position:relative;will-change:transform,filter;cursor:pointer}
+.gl-it img{width:100%;height:100%;object-fit:cover;object-position:top;border-radius:16px;box-shadow:0 8px 22px rgba(15,23,42,.25);display:block;-webkit-user-select:none;user-select:none;pointer-events:none}
+.gl-pad{flex:0 0 calc(50% - min(28vw,102.5px))}
+.gl-arr{position:absolute;top:50%;transform:translateY(-50%);width:38px;height:38px;border-radius:50%;border:none;background:rgba(255,255,255,.92);box-shadow:0 2px 10px rgba(15,23,42,.2);font-size:22px;line-height:1;color:#1e293b;cursor:pointer;z-index:200;display:flex;align-items:center;justify-content:center}
+.gl-arr.g{left:4px}.gl-arr.d{right:4px}
+.gl-nm{text-align:center;font-size:13px;font-weight:700;color:#2563eb;min-height:18px;margin-top:2px}
+.gl-dots{display:flex;gap:5px;justify-content:center;margin-top:6px}
+.gl-dots i{width:6px;height:6px;border-radius:3px;background:#cbd5e1;transition:all .25s}
+.gl-dots i.on{width:16px;background:#2563eb}
+@media (min-width:900px){.gl-it{flex-basis:215px}.gl-pad{flex-basis:calc(50% - 107.5px)}.gl-trk{height:500px}}
+</style>
 <div class="page" id="page-galerie">
   <div class="section">
     <h2 data-t="gal_title">📱 Captures d'écran</h2>
-    <div style="display:grid;grid-template-columns:repeat(3,1fr);gap:12px">
-      <img src="img01.jpeg" class="karbu-shot" style="width:100%;border-radius:14px;border:1px solid #e2e8f0;cursor:zoom-in" alt="KarBu"/>
-      <img src="img02.jpeg" class="karbu-shot" style="width:100%;border-radius:14px;border:1px solid #e2e8f0;cursor:zoom-in" alt="KarBu"/>
-      <img src="img03.jpeg" class="karbu-shot" style="width:100%;border-radius:14px;border:1px solid #e2e8f0;cursor:zoom-in" alt="KarBu"/>
-      <img src="img04.jpeg" class="karbu-shot" style="width:100%;border-radius:14px;border:1px solid #e2e8f0;cursor:zoom-in" alt="KarBu"/>
-      <img src="img05.jpeg" class="karbu-shot" style="width:100%;border-radius:14px;border:1px solid #e2e8f0;cursor:zoom-in" alt="KarBu"/>
-      <img src="img06.jpeg" class="karbu-shot" style="width:100%;border-radius:14px;border:1px solid #e2e8f0;cursor:zoom-in" alt="KarBu"/>
-      <img src="img07.jpeg" class="karbu-shot" style="width:100%;border-radius:14px;border:1px solid #e2e8f0;cursor:zoom-in" alt="KarBu"/>
-      <img src="img08.jpeg" class="karbu-shot" style="width:100%;border-radius:14px;border:1px solid #e2e8f0;cursor:zoom-in" alt="KarBu"/>
-      <img src="img09.jpeg" class="karbu-shot" style="width:100%;border-radius:14px;border:1px solid #e2e8f0;cursor:zoom-in" alt="KarBu"/>
-      <img src="img10.jpeg" class="karbu-shot" style="width:100%;border-radius:14px;border:1px solid #e2e8f0;cursor:zoom-in" alt="KarBu"/>
-      <img src="img11.jpeg" class="karbu-shot" style="width:100%;border-radius:14px;border:1px solid #e2e8f0;cursor:zoom-in" alt="KarBu"/>
-      <img src="img12.jpeg" class="karbu-shot" style="width:100%;border-radius:14px;border:1px solid #e2e8f0;cursor:zoom-in" alt="KarBu"/>
-      <img src="img13.jpeg" class="karbu-shot" style="width:100%;border-radius:14px;border:1px solid #e2e8f0;cursor:zoom-in" alt="KarBu"/>
-	  <img src="img14.jpeg" class="karbu-shot" style="width:100%;border-radius:14px;border:1px solid #e2e8f0;cursor:zoom-in" alt="KarBu"/>
-      <img src="img15.jpeg" class="karbu-shot" style="width:100%;border-radius:14px;border:1px solid #e2e8f0;cursor:zoom-in" alt="KarBu"/>
-	  <img src="img16.jpeg" class="karbu-shot" style="width:100%;border-radius:14px;border:1px solid #e2e8f0;cursor:zoom-in" alt="KarBu"/>
+    <div class="gl-tabs">
+      <button type="button" class="cl-tab gl-tab on" data-gt="f" data-t="gal_tab_f">Fonctionnalités</button>
+      <button type="button" class="cl-tab gl-tab" data-gt="t" data-t="gal_tab_t">Thèmes</button>
+      <button type="button" class="cl-tab gl-mode" id="gl-mode" aria-label="☀️ / 🌙">☀️</button>
     </div>
+    <div id="gl-f"></div>
+    <div id="gl-t" style="display:none"></div>
   </div>
 </div>
 
@@ -658,23 +680,110 @@ html:lang(de) .dl2-table td,html:lang(nl) .dl2-table td,html:lang(pt) .dl2-table
 </div>
 
 <script>
+/* Captures : déposer les images dans le dossier captures/ du site, avec ces noms (jusqu'à 6 par section) :
+   Fonctionnalités : f-<section>-c1.jpg, f-<section>-c2.jpg… (clair) et f-<section>-s1.jpg, f-<section>-s2.jpg… (sombre)
+     sections : accueil, liste, carte, comparateur, voyage, ajouter, historique, graphiques, comparatif, activite, parametres
+   Thèmes : t-verre-clair.jpg, t-verre-sombre.jpg, t-aucun-clair.jpg, t-aucun-sombre.jpg, t-comete.jpg, t-terre.jpg, t-nebuleuse.jpg, t-iris.jpg,
+            t-saisons1-printemps.jpg, -ete, -automne, -hiver, et pareil pour t-saisons2-…
+   Une section sans aucune image ne s'affiche pas (ex. Mode Voyage tant que ses captures ne sont pas là). */
 (function(){
-  const shots = Array.from(document.querySelectorAll('.karbu-shot'));
-  let cur = 0;
-  const ov = document.getElementById('lb-overlay');
-  const im = document.getElementById('lb-img');
-  shots.forEach((el,i)=>el.addEventListener('click',()=>lbOpen(i)));
-  window.lbOpen = function(i){ cur=i; im.src=shots[i].src; ov.style.display='flex'; }
-  window.lbClose = function(){ ov.style.display='none'; }
-  window.lbNav = function(d){ cur=(cur+d+shots.length)%shots.length; im.src=shots[cur].src; }
+  var DIR='captures/', MAX=6;
+  var FEAT=["accueil", "liste", "carte", "comparateur", "voyage", "ajouter", "historique", "graphiques", "comparatif", "activite", "parametres"], SEUL={comparatif:1};
+  var SA=['printemps','ete','automne','hiver'];
+  var THEMES=[
+    {k:'verre',l:['gal_th_vc','gal_th_vs'],f:['verre-clair','verre-sombre']},
+    {k:'comete',l:['gal_th_co'],f:['comete']},{k:'terre',l:['gal_th_te'],f:['terre']},
+    {k:'nebuleuse',l:['gal_th_ne'],f:['nebuleuse']},{k:'iris',l:['gal_th_ir'],f:['iris']},
+    {k:'saisons1',l:SA.map(function(x){return 'gal_sa_'+x;}),f:SA.map(function(x){return 'saisons1-'+x;}),n:'gal_th_s1'},
+    {k:'saisons2',l:SA.map(function(x){return 'gal_sa_'+x;}),f:SA.map(function(x){return 'saisons2-'+x;}),n:'gal_th_s2'},
+    {k:'aucun',l:['gal_th_auc','gal_th_aus'],f:['aucun-clair','aucun-sombre'],c:'gal_th_au'}
+  ];
+  var mode='c', tab='f', theme='verre';
+  try{ mode=localStorage.getItem('kbsite_galmode')||(matchMedia('(prefers-color-scheme: dark)').matches?'s':'c'); }catch(e){}
+  function L(k){ var l=document.documentElement.lang||'fr'; var t=(window.LANGS&&(LANGS[l]||LANGS.fr))||{}; return t[k]||(LANGS.fr&&LANGS.fr[k])||k; }
+
+  // ---- carrousel ----
+  function carrousel(liste, depart, boucle){ // liste : [{src, nom}] ; boucle : on tourne à l'infini (thèmes)
+    var n=liste.length, rep=(boucle&&n>2)?3:1, tout=[]; for(var r=0;r<rep;r++)tout=tout.concat(liste);
+    var w=document.createElement('div'); w.className='gl-car';
+    w.innerHTML='<div class="gl-trk"><div class="gl-pad"></div>'+tout.map(function(x){return '<div class="gl-it"><img loading="lazy" alt="" src="'+x.src+'"></div>';}).join('')+'<div class="gl-pad"></div></div>'
+      +'<button class="gl-arr g" aria-label="‹">‹</button><button class="gl-arr d" aria-label="›">›</button><div class="gl-nm"></div><div class="gl-dots">'+liste.map(function(){return '<i></i>';}).join('')+'</div>';
+    var trk=w.querySelector('.gl-trk'), its=[].slice.call(w.querySelectorAll('.gl-it')), nm=w.querySelector('.gl-nm'), dots=w.querySelectorAll('.gl-dots i'), cur=-1, rq=0, fin=0;
+    function maj(){ rq=0; var cx=trk.scrollLeft+trk.clientWidth/2, best=0, bd=1e9;
+      its.forEach(function(e,i){ var wd=e.offsetWidth, d=(e.offsetLeft+wd/2-cx)/wd, a=Math.abs(d); if(a<bd){bd=a;best=i;}
+        if(a>4){ e.style.opacity='0'; return; }
+        e.style.transform='translateX('+(-Math.sign(d)*Math.min(a,3)*wd*(innerWidth>=900?.04:.16))+'px) scale('+(1-Math.min(a,2.5)*.12)+')';   // ordinateur : les voisines se voient en entier
+        e.style.filter=a<1.5?'none':'blur('+((Math.min(a,3)-1.4)*2).toFixed(1)+'px)';   // les 3 du centre restent nettes
+        e.style.opacity=(1-Math.max(0,Math.min(a,3)-1)*.25).toFixed(2); e.style.zIndex=100-Math.round(a*10); });
+      if(best!==cur){ cur=best; var k=best%n; nm.textContent=liste[k]&&liste[k].nom?liste[k].nom:''; [].forEach.call(dots,function(p,i){p.className=i===k?'on':'';}); } }
+    function va(i,doux){ i=Math.max(0,Math.min(its.length-1,i)); var e=its[i]; trk.scrollTo({left:e.offsetLeft+e.offsetWidth/2-trk.clientWidth/2,behavior:doux?'smooth':'auto'}); }
+    // boucle : une fois arrêté sur une copie du bord, on revient en douce sur la copie du milieu (même image)
+    function recaler(){ if(rep<3||cur<0)return; if(cur<n||cur>=2*n){ var c=n+(cur%n); trk.style.scrollSnapType='none'; va(c,false); cur=-1; maj(); requestAnimationFrame(function(){ trk.style.scrollSnapType=''; }); } }
+    trk.addEventListener('scroll',function(){ if(!rq)rq=requestAnimationFrame(maj); clearTimeout(fin); fin=setTimeout(recaler,160); },{passive:true});
+    window.addEventListener('resize',function(){ va(cur<0?(rep>1?n:0):cur,false); maj(); });
+    its.forEach(function(e,i){ e.addEventListener('click',function(){ if(i===cur) lbOpen(liste.map(function(x){return x.src;}),i%n); else va(i,true); }); });
+    w.querySelector('.gl-arr.g').onclick=function(){ va(cur-1,true); };
+    w.querySelector('.gl-arr.d').onclick=function(){ va(cur+1,true); };
+    if(n<2){ [].forEach.call(w.querySelectorAll('.gl-arr,.gl-dots'),function(x){x.style.display='none';}); }   // une seule capture : ni flèches ni points
+    if(rep>1){ w.querySelector('.gl-dots').style.display='none'; }   // thèmes : le nom sous l'image suffit
+    requestAnimationFrame(function(){ va((rep>1?n:0)+(depart||0),false); maj(); });
+    return w;
+  }
+  // garde seulement les images qui existent vraiment
+  function charger(srcs, fin){ var ok=new Array(srcs.length), n=srcs.length; if(!n)return fin([]);
+    srcs.forEach(function(s,i){ var im=new Image(); im.onload=function(){ok[i]=s; if(--n===0)fin(ok.filter(Boolean));}; im.onerror=function(){ if(--n===0)fin(ok.filter(Boolean)); }; im.src=s; }); }
+
+  // ---- Fonctionnalités ----
+  var cacheF={};
+  function rendreF(){
+    var box=document.getElementById('gl-f'); box.innerHTML='<p class="gl-intro" data-t="gal_f_intro">'+L('gal_f_intro')+'</p>';
+    FEAT.forEach(function(k){
+      var sec=document.createElement('div'); sec.className='gl-sec'; sec.style.display='none';
+      sec.innerHTML='<h3><span data-t="gal_f_'+k+'_h">'+L('gal_f_'+k+'_h')+'</span>'+(SEUL[k]?'<span class="gl-only" data-t="gal_seul">'+L('gal_seul')+'</span>':'')+'</h3><p data-t="gal_f_'+k+'_p">'+L('gal_f_'+k+'_p')+'</p>';
+      box.appendChild(sec);
+      var cle=k+mode, srcs=[]; for(var i=1;i<=MAX;i++)srcs.push(DIR+'f-'+k+'-'+mode+i+'.jpg');
+      function poser(ok){ cacheF[cle]=ok; if(!ok.length)return; sec.style.display=''; sec.appendChild(carrousel(ok.map(function(s){return {src:s};}),0)); }
+      if(cacheF[cle])poser(cacheF[cle]); else charger(srcs,poser);
+    });
+  }
+  // ---- Thèmes ----
+  var carT=null;
+  function rendreT(){   // tous les thèmes dans un seul carrousel qui tourne à l'infini
+    var box=document.getElementById('gl-t');
+    box.innerHTML='<div class="gl-sec"><p data-t="gal_t_p">'+L('gal_t_p')+'</p><div id="gl-t-car"></div></div>';
+    var srcs=[], noms=[];
+    THEMES.forEach(function(t){ t.f.forEach(function(f,i){ srcs.push(DIR+'t-'+f+'.jpg'); noms.push((t.n?L(t.n)+' · ':'')+L(t.l[i])); }); });
+    charger(srcs,function(ok){ var liste=ok.map(function(s){ return {src:s,nom:noms[srcs.indexOf(s)]}; });
+      var c=document.getElementById('gl-t-car'); if(!c)return; c.innerHTML=''; if(ok.length){ carT=carrousel(liste,0,true); c.appendChild(carT); } });
+  }
+  function onglets(){
+    [].forEach.call(document.querySelectorAll('#page-galerie .gl-tab'),function(b){ b.classList.toggle('on',b.getAttribute('data-gt')===tab); });
+    document.getElementById('gl-f').style.display=tab==='f'?'':'none';
+    document.getElementById('gl-t').style.display=tab==='t'?'':'none';
+    document.getElementById('gl-mode').style.display=tab==='f'?'':'none';
+    var gm=document.getElementById('gl-mode'); gm.textContent=mode==='s'?'🌙':'☀️'; gm.title=L(mode==='s'?'gal_sombre':'gal_clair');
+  }
+  function init(){
+    if(!document.getElementById('gl-f'))return;
+    [].forEach.call(document.querySelectorAll('#page-galerie .gl-tab'),function(b){ b.onclick=function(){ tab=b.getAttribute('data-gt'); onglets(); if(tab==='t'&&!document.getElementById('gl-t-car'))rendreT(); }; });
+    document.getElementById('gl-mode').onclick=function(){ mode=mode==='s'?'c':'s'; try{localStorage.setItem('kbsite_galmode',mode);}catch(e){} onglets(); rendreF(); };
+    onglets(); rendreF();
+    // les carrousels ont besoin d'être visibles pour se centrer : on recentre en ouvrant la page
+    var sp=window.showPage; if(typeof sp==='function') window.showPage=function(n){ sp(n); if(n==='galerie')setTimeout(function(){ rendreF(); if(tab==='t')rendreT(); },30); };
+    // libellés des noms de thèmes quand on change de langue
+    var sl=window.setLangSite; if(typeof sl==='function') window.setLangSite=function(l){ sl(l); if(document.getElementById('gl-t-car'))rendreT(); };
+  }
+  if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',init); else init();
+
+  // ---- agrandissement ----
+  var lbL=[], lbI=0, ov=document.getElementById('lb-overlay'), im=document.getElementById('lb-img');
+  window.lbOpen=function(liste,i){ lbL=liste; lbI=i; im.src=lbL[i]; ov.style.display='flex'; };
+  window.lbClose=function(){ ov.style.display='none'; };
+  window.lbNav=function(d){ if(!lbL.length)return; lbI=(lbI+d+lbL.length)%lbL.length; im.src=lbL[lbI]; };
   ov.addEventListener('click',function(e){ if(e.target===ov) lbClose(); });
-  document.addEventListener('keydown',function(e){
-    if(ov.style.display==='flex'){
-      if(e.key==='ArrowLeft') lbNav(-1);
-      if(e.key==='ArrowRight') lbNav(1);
-      if(e.key==='Escape') lbClose();
-    }
-  });
+  document.addEventListener('keydown',function(e){ if(ov.style.display==='flex'){ if(e.key==='ArrowLeft')lbNav(-1); if(e.key==='ArrowRight')lbNav(1); if(e.key==='Escape')lbClose(); } });
+  var tx=0; ov.addEventListener('touchstart',function(e){tx=e.touches[0].clientX;},{passive:true});
+  ov.addEventListener('touchend',function(e){ var dx=e.changedTouches[0].clientX-tx; if(Math.abs(dx)>50)lbNav(dx<0?1:-1); },{passive:true});
 })();
 </script>
   <!-- PAGE AIDE -->
@@ -914,7 +1023,7 @@ cl_v40_content:"▪ Ajout du Diagnostic OBD2 — batterie, moteur, réservoir et
   cl_pt_date:"12 novembre 2026",cl_pt_p:"▪ Ajout des prix officiels des carburants du Portugal, dans KarBu et KarBu Go",cl_42_date:"26 novembre 2026",cl_42_p:"▪ Page d'accueil repensée<br>▪ Ajout d'un plein ou d'une recharge simplifié<br>▪ Historique : détails du dernier plein simplifiés<br>▪ Graphiques : tableaux par date décroissante<br>▪ Paramètres réorganisés, ajout et suppression des véhicules<br>▪ Améliorations visuelles et corrections",cl_43_date:"30 novembre 2026",cl_43_p:"<b>KarBu uniquement</b><br>▪ Nouveau Comparatif annuel dans Activité : comparez deux années, tous pays ou un seul, et voyez ce que votre conduite vous a fait économiser<br>▪ Photo du comparatif en un clic",cl_421_date:"30 novembre 2026",cl_50_date:"Bientôt",cl_421_p:"▪ Consommation moyenne et prix moyen du litre plus justes<br>▪ Libellés plus clairs : « Coût » et « Prix moyen payé »<br>▪ Comparateur de stations repensé : « Meilleur choix » et économie sur la carte de la station<br>▪ Prix sur la carte plus fins : moins de chevauchements",
 cl_vxx_date:"2026",
 cl_vxx_p:"Vos suggestions — À l'écoute de vos remarques et améliorations.",
-  gal_title:"📱 Captures d'écran",
+  gal_title:"📱 Captures d'écran", gal_f_intro:"Ces captures montrent KarBu ; KarBu Go est identique, sauf les fonctions marquées « KarBu uniquement ».", gal_tab_f:"Fonctionnalités", gal_tab_t:"Thèmes", gal_clair:"☀️ Clair", gal_sombre:"🌙 Sombre", gal_seul:"KarBu uniquement", gal_f_accueil_h:"🏠 Accueil", gal_f_accueil_p:"Conso, coût et autonomie en un coup d'œil, avec la station la moins chère et l'économie réelle sur un plein.", gal_f_liste_h:"📋 Prix des stations", gal_f_liste_p:"Les stations autour de vous, triées par distance ou par prix, avec ce que vous gagnez ou perdez.", gal_f_carte_h:"🗺️ Carte des stations", gal_f_carte_p:"Tous les prix sur la carte, avec un filtre par enseigne.", gal_f_comparateur_h:"⚖️ Comparateur de stations", gal_f_comparateur_p:"Deux stations face à face : à partir de combien de litres le détour devient rentable.", gal_f_voyage_h:"🌍 Mode Voyage", gal_f_voyage_p:"Votre trajet, les arrêts carburant prévus et les stations sur la route.", gal_f_graphiques_h:"📈 Graphiques", gal_f_graphiques_p:"Consommation et prix au fil des pleins : ▼ meilleur, ▲ pire, une couleur par pays.", gal_f_comparatif_h:"📊 Comparatif annuel", gal_f_comparatif_p:"Une année face à l'autre : kilomètres, litres, consommation et coût.", gal_f_parametres_h:"🔧 Véhicule et entretiens", gal_f_parametres_p:"Révision, contrôle technique, assurance : les rappels arrivent au bon moment.", gal_f_ajouter_h:"➕ Ajouter un plein", gal_f_ajouter_p:"Date, kilomètres, litres et prix : le coût se calcule tout seul. Plein partiel, premium et note possibles.", gal_f_historique_h:"🕓 Historique", gal_f_historique_p:"Tous vos pleins et entretiens, avec la conso et le prix comparés au plein d'avant.", gal_f_activite_h:"📋 Activité", gal_f_activite_p:"Toutes vos statistiques rangées par thème : utilisation, carburant, consommation, coût, entretiens. Diagnostic moteur, batterie et turbo avec un boîtier OBD2 Bluetooth, selon le véhicule.", gal_t_p:"Faites glisser pour voir chaque écran. Touchez l'image du centre pour l'agrandir.", gal_th_v:"Verre", gal_th_vc:"Verre clair", gal_th_vs:"Verre sombre", gal_th_co:"Comète", gal_th_te:"Terre", gal_th_ne:"Nébuleuse", gal_th_ir:"Iris", gal_th_s1:"Saisons 1", gal_th_s2:"Saisons 2", gal_th_au:"Sans effet", gal_th_auc:"Sans effet, clair", gal_th_aus:"Sans effet, sombre", gal_sa_printemps:"Printemps", gal_sa_ete:"Été", gal_sa_automne:"Automne", gal_sa_hiver:"Hiver",
   aide_title:"❓ Aide & Guide d'utilisation",
   aide_s1h:"🚙 Démarrage rapide",
   aide_s1l1:"Ouvrez KarBu, enregistrez votre pays et ajoutez votre premier véhicule",
@@ -1086,7 +1195,7 @@ cl_v40_content:"▪ Added OBD2 Diagnostics — real-time battery, engine, fuel t
   cl_pt_date:"12 November 2026",cl_pt_p:"▪ Added official fuel prices for Portugal, in KarBu and KarBu Go",cl_42_date:"26 November 2026",cl_42_p:"▪ Redesigned home page<br>▪ Simpler refuel and charging entry<br>▪ History: simplified last refuel details<br>▪ Charts: tables sorted by date, newest first<br>▪ Reorganised settings, with adding and deleting vehicles<br>▪ Visual improvements and fixes",cl_43_date:"30 November 2026",cl_43_p:"<b>KarBu only</b><br>▪ New yearly Comparison in Activity: compare two years, all countries or just one, and see how much your driving saved you<br>▪ One-tap photo of the comparison",cl_421_date:"30 November 2026",cl_50_date:"Coming soon",cl_421_p:"▪ More accurate average consumption and average price per litre<br>▪ Clearer labels: “Cost” and “Avg. price paid”<br>▪ Redesigned station comparison: “Best choice” and savings shown on the station's card<br>▪ Slimmer prices on the map: less overlap",
 cl_vxx_date:"2026",
 cl_vxx_p:"Your suggestions — Listening to your feedback and improvements.",
-  gal_title:"📱 Screenshots",
+  gal_title:"📱 Screenshots", gal_f_intro:"These screenshots show KarBu; KarBu Go is identical, except for the features marked “KarBu only”.", gal_tab_f:"Features", gal_tab_t:"Themes", gal_clair:"☀️ Light", gal_sombre:"🌙 Dark", gal_seul:"KarBu only", gal_f_accueil_h:"🏠 Home", gal_f_accueil_p:"Consumption, cost and range at a glance, with the cheapest station and the real saving on a full tank.", gal_f_liste_h:"📋 Station prices", gal_f_liste_p:"Stations around you, sorted by distance or price, with what you gain or lose.", gal_f_carte_h:"🗺️ Station map", gal_f_carte_p:"Every price on the map, with a brand filter.", gal_f_comparateur_h:"⚖️ Station comparison", gal_f_comparateur_p:"Two stations side by side: from how many litres the detour pays off.", gal_f_voyage_h:"🌍 Trip mode", gal_f_voyage_p:"Your route, the planned fuel stops and the stations along the way.", gal_f_graphiques_h:"📈 Charts", gal_f_graphiques_p:"Consumption and prices refuel after refuel: ▼ best, ▲ worst, one colour per country.", gal_f_comparatif_h:"📊 Yearly comparison", gal_f_comparatif_p:"One year against another: kilometres, litres, consumption and cost.", gal_f_parametres_h:"🔧 Vehicle and maintenance", gal_f_parametres_p:"Service, inspection, insurance: reminders arrive at the right time.", gal_f_ajouter_h:"➕ Add a refuel", gal_f_ajouter_p:"Date, kilometres, litres and price: the cost works itself out. Partial fill, premium and notes available.", gal_f_historique_h:"🕓 History", gal_f_historique_p:"All your refuels and maintenance, with consumption and price compared to the previous refuel.", gal_f_activite_h:"📋 Activity", gal_f_activite_p:"All your statistics sorted by topic: usage, fuel, consumption, cost, maintenance. Engine, battery and turbo diagnostics with a Bluetooth OBD2 adapter, depending on the vehicle.", gal_t_p:"Swipe to see each screen. Tap the centre image to enlarge it.", gal_th_v:"Glass", gal_th_vc:"Light Glass", gal_th_vs:"Dark Glass", gal_th_co:"Comet", gal_th_te:"Earth", gal_th_ne:"Nebula", gal_th_ir:"Iris", gal_th_s1:"Seasons 1", gal_th_s2:"Seasons 2", gal_th_au:"No effect", gal_th_auc:"No effect, light", gal_th_aus:"No effect, dark", gal_sa_printemps:"Spring", gal_sa_ete:"Summer", gal_sa_automne:"Autumn", gal_sa_hiver:"Winter",
   aide_title:"❓ Help & User Guide",
   aide_s1h:"🚙 Quick start",
   aide_s1l1:"Open KarBu, register your country and add your first vehicle",
@@ -1258,7 +1367,7 @@ cl_v40_content:"▪ OBD2-Diagnose hinzugefügt — Batterie, Motor, Tank und Tur
   cl_pt_date:"12. November 2026",cl_pt_p:"▪ Offizielle Kraftstoffpreise für Portugal hinzugefügt, in KarBu und KarBu Go",cl_42_date:"26. November 2026",cl_42_p:"▪ Neu gestaltete Startseite<br>▪ Einfachere Eingabe von Tankungen und Ladevorgängen<br>▪ Verlauf: vereinfachte Details der letzten Tankung<br>▪ Diagramme: Tabellen nach Datum absteigend<br>▪ Einstellungen neu geordnet, mit Hinzufügen und Löschen von Fahrzeugen<br>▪ Optische Verbesserungen und Fehlerbehebungen",cl_43_date:"30. November 2026",cl_43_p:"<b>Nur KarBu</b><br>▪ Neuer Jahresvergleich in Aktivität: zwei Jahre vergleichen, alle Länder oder nur eines, und sehen, was Ihre Fahrweise gespart hat<br>▪ Foto des Vergleichs mit einem Tippen",cl_421_date:"30. November 2026",cl_50_date:"Demnächst",cl_421_p:"▪ Genauerer Durchschnittsverbrauch und durchschnittlicher Literpreis<br>▪ Klarere Bezeichnungen: „Kosten“ und „Ø gezahlter Preis“<br>▪ Neuer Tankstellenvergleich: „Beste Wahl“ und Ersparnis direkt auf der Karte der Tankstelle<br>▪ Schmalere Preise auf der Karte: weniger Überlappungen",
 cl_vxx_date:"2026",
 cl_vxx_p:"Ihre Vorschläge — Wir hören auf Ihr Feedback.",
-  gal_title:"📱 Screenshots",
+  gal_title:"📱 Screenshots", gal_f_intro:"Diese Screenshots zeigen KarBu; KarBu Go ist identisch, bis auf die mit „Nur KarBu“ gekennzeichneten Funktionen.", gal_tab_f:"Funktionen", gal_tab_t:"Designs", gal_clair:"☀️ Hell", gal_sombre:"🌙 Dunkel", gal_seul:"Nur KarBu", gal_f_accueil_h:"🏠 Startseite", gal_f_accueil_p:"Verbrauch, Kosten und Reichweite auf einen Blick, mit der günstigsten Tankstelle und der echten Ersparnis pro Tankfüllung.", gal_f_liste_h:"📋 Tankstellenpreise", gal_f_liste_p:"Die Tankstellen in Ihrer Nähe, nach Entfernung oder Preis sortiert, mit Ihrem Gewinn oder Verlust.", gal_f_carte_h:"🗺️ Tankstellenkarte", gal_f_carte_p:"Alle Preise auf der Karte, mit Markenfilter.", gal_f_comparateur_h:"⚖️ Tankstellenvergleich", gal_f_comparateur_p:"Zwei Tankstellen im direkten Vergleich: ab wie vielen Litern sich der Umweg lohnt.", gal_f_voyage_h:"🌍 Reisemodus", gal_f_voyage_p:"Ihre Route, die geplanten Tankstopps und die Tankstellen unterwegs.", gal_f_graphiques_h:"📈 Diagramme", gal_f_graphiques_p:"Verbrauch und Preise Tankfüllung für Tankfüllung: ▼ beste, ▲ schlechteste, eine Farbe pro Land.", gal_f_comparatif_h:"📊 Jahresvergleich", gal_f_comparatif_p:"Ein Jahr gegen das andere: Kilometer, Liter, Verbrauch und Kosten.", gal_f_parametres_h:"🔧 Fahrzeug und Wartung", gal_f_parametres_p:"Inspektion, HU, Versicherung: Erinnerungen genau zur richtigen Zeit.", gal_f_ajouter_h:"➕ Tankfüllung erfassen", gal_f_ajouter_p:"Datum, Kilometer, Liter und Preis: die Kosten werden automatisch berechnet. Teilfüllung, Premium und Notiz möglich.", gal_f_historique_h:"🕓 Verlauf", gal_f_historique_p:"Alle Tankfüllungen und Wartungen, mit Verbrauch und Preis im Vergleich zur vorherigen Tankfüllung.", gal_f_activite_h:"📋 Aktivität", gal_f_activite_p:"Alle Statistiken nach Themen geordnet: Nutzung, Kraftstoff, Verbrauch, Kosten, Wartung. Diagnose von Motor, Batterie und Turbo mit einem Bluetooth-OBD2-Adapter, je nach Fahrzeug.", gal_t_p:"Wischen Sie, um jeden Bildschirm zu sehen. Tippen Sie auf das mittlere Bild, um es zu vergrößern.", gal_th_v:"Glas", gal_th_vc:"Glas hell", gal_th_vs:"Glas dunkel", gal_th_co:"Komet", gal_th_te:"Erde", gal_th_ne:"Nebel", gal_th_ir:"Iris", gal_th_s1:"Jahreszeiten 1", gal_th_s2:"Jahreszeiten 2", gal_th_au:"Ohne Effekt", gal_th_auc:"Ohne Effekt, hell", gal_th_aus:"Ohne Effekt, dunkel", gal_sa_printemps:"Frühling", gal_sa_ete:"Sommer", gal_sa_automne:"Herbst", gal_sa_hiver:"Winter",
   aide_title:"❓ Hilfe & Benutzerhandbuch",
   aide_s1h:"🚙 Schnellstart",
   aide_s1l1:"Öffnen Sie KarBu, registrieren Sie Ihr Land und fügen Sie Ihr erstes Fahrzeug hinzu",
@@ -1430,7 +1539,7 @@ cl_v40_content:"▪ Añadido el Diagnóstico OBD2 — batería, motor, depósito
   cl_pt_date:"12 de noviembre de 2026",cl_pt_p:"▪ Añadidos los precios oficiales de los carburantes de Portugal, en KarBu y KarBu Go",cl_42_date:"26 de noviembre de 2026",cl_42_p:"▪ Página de inicio rediseñada<br>▪ Registro de repostajes y recargas simplificado<br>▪ Historial: detalles del último repostaje simplificados<br>▪ Gráficos: tablas por fecha descendente<br>▪ Ajustes reorganizados, con alta y baja de vehículos<br>▪ Mejoras visuales y correcciones",cl_43_date:"30 de noviembre de 2026",cl_43_p:"<b>Solo KarBu</b><br>▪ Nueva Comparativa anual en Actividad: compara dos años, todos los países o solo uno, y descubre cuánto te ha hecho ahorrar tu conducción<br>▪ Foto de la comparativa en un toque",cl_421_date:"30 de noviembre de 2026",cl_50_date:"Muy pronto",cl_421_p:"▪ Consumo medio y precio medio del litro más precisos<br>▪ Etiquetas más claras: «Coste» y «Precio medio pagado»<br>▪ Comparador de gasolineras renovado: «Mejor opción» y ahorro en la tarjeta de la gasolinera<br>▪ Precios en el mapa más finos: menos solapamientos",
 cl_vxx_date:"2026",
 cl_vxx_p:"Sus sugerencias — Atentos a sus comentarios y mejoras.",
-  gal_title:"📱 Capturas de pantalla",
+  gal_title:"📱 Capturas de pantalla", gal_f_intro:"Estas capturas muestran KarBu; KarBu Go es idéntica, salvo las funciones marcadas «Solo KarBu».", gal_tab_f:"Funciones", gal_tab_t:"Temas", gal_clair:"☀️ Claro", gal_sombre:"🌙 Oscuro", gal_seul:"Solo KarBu", gal_f_accueil_h:"🏠 Inicio", gal_f_accueil_p:"Consumo, coste y autonomía de un vistazo, con la gasolinera más barata y el ahorro real en un depósito lleno.", gal_f_liste_h:"📋 Precios de gasolineras", gal_f_liste_p:"Las gasolineras a tu alrededor, ordenadas por distancia o por precio, con lo que ganas o pierdes.", gal_f_carte_h:"🗺️ Mapa de gasolineras", gal_f_carte_p:"Todos los precios en el mapa, con filtro por marca.", gal_f_comparateur_h:"⚖️ Comparador de gasolineras", gal_f_comparateur_p:"Dos gasolineras frente a frente: a partir de cuántos litros compensa el desvío.", gal_f_voyage_h:"🌍 Modo Viaje", gal_f_voyage_p:"Tu ruta, las paradas de repostaje previstas y las gasolineras en el camino.", gal_f_graphiques_h:"📈 Gráficos", gal_f_graphiques_p:"Consumo y precios repostaje a repostaje: ▼ mejor, ▲ peor, un color por país.", gal_f_comparatif_h:"📊 Comparativa anual", gal_f_comparatif_p:"Un año frente a otro: kilómetros, litros, consumo y coste.", gal_f_parametres_h:"🔧 Vehículo y mantenimiento", gal_f_parametres_p:"Revisión, ITV, seguro: los recordatorios llegan en el momento justo.", gal_f_ajouter_h:"➕ Añadir un repostaje", gal_f_ajouter_p:"Fecha, kilómetros, litros y precio: el coste se calcula solo. Repostaje parcial, premium y nota disponibles.", gal_f_historique_h:"🕓 Historial", gal_f_historique_p:"Todos tus repostajes y mantenimientos, con el consumo y el precio comparados con el repostaje anterior.", gal_f_activite_h:"📋 Actividad", gal_f_activite_p:"Todas tus estadísticas ordenadas por tema: uso, combustible, consumo, coste, mantenimiento. Diagnóstico de motor, batería y turbo con un adaptador OBD2 Bluetooth, según el vehículo.", gal_t_p:"Desliza para ver cada pantalla. Toca la imagen central para ampliarla.", gal_th_v:"Cristal", gal_th_vc:"Cristal claro", gal_th_vs:"Cristal oscuro", gal_th_co:"Cometa", gal_th_te:"Tierra", gal_th_ne:"Nebulosa", gal_th_ir:"Iris", gal_th_s1:"Estaciones 1", gal_th_s2:"Estaciones 2", gal_th_au:"Sin efecto", gal_th_auc:"Sin efecto, claro", gal_th_aus:"Sin efecto, oscuro", gal_sa_printemps:"Primavera", gal_sa_ete:"Verano", gal_sa_automne:"Otoño", gal_sa_hiver:"Invierno",
   aide_title:"❓ Ayuda y guía",
   aide_s1h:"🚙 Inicio rápido",
   aide_s1l1:"Abre KarBu, registra tu país y añade tu primer vehículo",
@@ -1602,7 +1711,7 @@ cl_v40_content:"▪ Aggiunta la Diagnostica OBD2 — batteria, motore, serbatoio
   cl_pt_date:"12 novembre 2026",cl_pt_p:"▪ Aggiunti i prezzi ufficiali dei carburanti del Portogallo, in KarBu e KarBu Go",cl_42_date:"26 novembre 2026",cl_42_p:"▪ Pagina iniziale ridisegnata<br>▪ Inserimento di rifornimenti e ricariche semplificato<br>▪ Cronologia: dettagli dell'ultimo rifornimento semplificati<br>▪ Grafici: tabelle per data decrescente<br>▪ Impostazioni riorganizzate, con aggiunta ed eliminazione dei veicoli<br>▪ Miglioramenti grafici e correzioni",cl_43_date:"30 novembre 2026",cl_43_p:"<b>Solo KarBu</b><br>▪ Nuovo Confronto annuale in Attività: confronta due anni, tutti i paesi o uno solo, e scopri quanto ti ha fatto risparmiare la tua guida<br>▪ Foto del confronto con un tocco",cl_421_date:"30 novembre 2026",cl_50_date:"Prossimamente",cl_421_p:"▪ Consumo medio e prezzo medio al litro più precisi<br>▪ Etichette più chiare: «Costo» e «Prezzo medio pagato»<br>▪ Comparatore di distributori rinnovato: «Scelta migliore» e risparmio sulla scheda del distributore<br>▪ Prezzi sulla mappa più sottili: meno sovrapposizioni",
 cl_vxx_date:"2026",
 cl_vxx_p:"I tuoi suggerimenti — In ascolto dei tuoi commenti e miglioramenti.",
-  gal_title:"📱 Screenshot",
+  gal_title:"📱 Screenshot", gal_f_intro:"Queste schermate mostrano KarBu; KarBu Go è identica, tranne le funzioni contrassegnate «Solo KarBu».", gal_tab_f:"Funzionalità", gal_tab_t:"Temi", gal_clair:"☀️ Chiaro", gal_sombre:"🌙 Scuro", gal_seul:"Solo KarBu", gal_f_accueil_h:"🏠 Home", gal_f_accueil_p:"Consumo, costo e autonomia a colpo d'occhio, con il distributore più economico e il risparmio reale su un pieno.", gal_f_liste_h:"📋 Prezzi dei distributori", gal_f_liste_p:"I distributori intorno a te, ordinati per distanza o per prezzo, con quanto guadagni o perdi.", gal_f_carte_h:"🗺️ Mappa dei distributori", gal_f_carte_p:"Tutti i prezzi sulla mappa, con filtro per marchio.", gal_f_comparateur_h:"⚖️ Confronto distributori", gal_f_comparateur_p:"Due distributori a confronto: da quanti litri la deviazione conviene.", gal_f_voyage_h:"🌍 Modalità Viaggio", gal_f_voyage_p:"Il tuo percorso, le soste rifornimento previste e i distributori lungo la strada.", gal_f_graphiques_h:"📈 Grafici", gal_f_graphiques_p:"Consumo e prezzi pieno dopo pieno: ▼ migliore, ▲ peggiore, un colore per paese.", gal_f_comparatif_h:"📊 Confronto annuale", gal_f_comparatif_p:"Un anno a confronto con l'altro: chilometri, litri, consumo e costo.", gal_f_parametres_h:"🔧 Veicolo e manutenzione", gal_f_parametres_p:"Tagliando, revisione, assicurazione: i promemoria arrivano al momento giusto.", gal_f_ajouter_h:"➕ Aggiungi un pieno", gal_f_ajouter_p:"Data, chilometri, litri e prezzo: il costo si calcola da solo. Pieno parziale, premium e nota disponibili.", gal_f_historique_h:"🕓 Cronologia", gal_f_historique_p:"Tutti i tuoi pieni e manutenzioni, con consumo e prezzo confrontati con il pieno precedente.", gal_f_activite_h:"📋 Attività", gal_f_activite_p:"Tutte le statistiche ordinate per tema: utilizzo, carburante, consumo, costo, manutenzione. Diagnosi di motore, batteria e turbo con un adattatore OBD2 Bluetooth, a seconda del veicolo.", gal_t_p:"Scorri per vedere ogni schermata. Tocca l'immagine centrale per ingrandirla.", gal_th_v:"Vetro", gal_th_vc:"Vetro chiaro", gal_th_vs:"Vetro scuro", gal_th_co:"Cometa", gal_th_te:"Terra", gal_th_ne:"Nebulosa", gal_th_ir:"Iris", gal_th_s1:"Stagioni 1", gal_th_s2:"Stagioni 2", gal_th_au:"Senza effetto", gal_th_auc:"Senza effetto, chiaro", gal_th_aus:"Senza effetto, scuro", gal_sa_printemps:"Primavera", gal_sa_ete:"Estate", gal_sa_automne:"Autunno", gal_sa_hiver:"Inverno",
   aide_title:"❓ Aiuto e guida",
   aide_s1h:"🚙 Avvio rapido",
   aide_s1l1:"Apri KarBu, registra il tuo paese e aggiungi il tuo primo veicolo",
@@ -1779,7 +1888,7 @@ cl_v40_content:"▪ OBD2-diagnose toegevoegd — accu, motor, brandstoftank en t
   cl_pt_date:"12 november 2026",cl_pt_p:"▪ Officiële brandstofprijzen voor Portugal toegevoegd, in KarBu en KarBu Go",cl_42_date:"26 november 2026",cl_42_p:"▪ Vernieuwde startpagina<br>▪ Eenvoudiger tankbeurten en laadbeurten invoeren<br>▪ Geschiedenis: vereenvoudigde details van de laatste tankbeurt<br>▪ Grafieken: tabellen op aflopende datum<br>▪ Instellingen opnieuw ingedeeld, met toevoegen en verwijderen van voertuigen<br>▪ Visuele verbeteringen en correcties",cl_43_date:"30 november 2026",cl_43_p:"<b>Alleen KarBu</b><br>▪ Nieuwe Jaarvergelijking in Activiteit: vergelijk twee jaren, alle landen of één land, en zie hoeveel je rijstijl je heeft bespaard<br>▪ Foto van de vergelijking met één tik",cl_421_date:"30 november 2026",cl_50_date:"Binnenkort",cl_421_p:"▪ Nauwkeuriger gemiddeld verbruik en gemiddelde literprijs<br>▪ Duidelijkere labels: ‘Kosten’ en ‘Gem. betaalde prijs’<br>▪ Vernieuwde stationsvergelijking: ‘Beste keuze’ en besparing op de kaart van het station<br>▪ Smallere prijzen op de kaart: minder overlapping",
 cl_vxx_date:"2026",
 cl_vxx_p:"Uw suggesties — Wij luisteren naar uw feedback.",
-  gal_title:"📱 Schermafbeeldingen",
+  gal_title:"📱 Schermafbeeldingen", gal_f_intro:"Deze schermafbeeldingen tonen KarBu; KarBu Go is identiek, behalve de functies met „Alleen KarBu”.", gal_tab_f:"Functies", gal_tab_t:"Thema's", gal_clair:"☀️ Licht", gal_sombre:"🌙 Donker", gal_seul:"Alleen KarBu", gal_f_accueil_h:"🏠 Start", gal_f_accueil_p:"Verbruik, kosten en actieradius in één oogopslag, met het goedkoopste station en de echte besparing op een volle tank.", gal_f_liste_h:"📋 Stationprijzen", gal_f_liste_p:"De stations om u heen, gesorteerd op afstand of prijs, met wat u wint of verliest.", gal_f_carte_h:"🗺️ Stationkaart", gal_f_carte_p:"Alle prijzen op de kaart, met een merkfilter.", gal_f_comparateur_h:"⚖️ Stations vergelijken", gal_f_comparateur_p:"Twee stations naast elkaar: vanaf hoeveel liter de omweg loont.", gal_f_voyage_h:"🌍 Reismodus", gal_f_voyage_p:"Uw route, de geplande tankstops en de stations onderweg.", gal_f_graphiques_h:"📈 Grafieken", gal_f_graphiques_p:"Verbruik en prijzen per tankbeurt: ▼ beste, ▲ slechtste, één kleur per land.", gal_f_comparatif_h:"📊 Jaarvergelijking", gal_f_comparatif_p:"Het ene jaar tegenover het andere: kilometers, liters, verbruik en kosten.", gal_f_parametres_h:"🔧 Voertuig en onderhoud", gal_f_parametres_p:"Onderhoud, APK, verzekering: herinneringen op het juiste moment.", gal_f_ajouter_h:"➕ Tankbeurt toevoegen", gal_f_ajouter_p:"Datum, kilometers, liters en prijs: de kosten worden vanzelf berekend. Gedeeltelijke tankbeurt, premium en notitie mogelijk.", gal_f_historique_h:"🕓 Geschiedenis", gal_f_historique_p:"Al uw tankbeurten en onderhoud, met verbruik en prijs vergeleken met de vorige tankbeurt.", gal_f_activite_h:"📋 Activiteit", gal_f_activite_p:"Al uw statistieken per onderwerp: gebruik, brandstof, verbruik, kosten, onderhoud. Diagnose van motor, accu en turbo met een Bluetooth-OBD2-adapter, afhankelijk van het voertuig.", gal_t_p:"Veeg om elk scherm te zien. Tik op de middelste afbeelding om te vergroten.", gal_th_v:"Glas", gal_th_vc:"Licht glas", gal_th_vs:"Donker glas", gal_th_co:"Komeet", gal_th_te:"Aarde", gal_th_ne:"Nevel", gal_th_ir:"Iris", gal_th_s1:"Seizoenen 1", gal_th_s2:"Seizoenen 2", gal_th_au:"Zonder effect", gal_th_auc:"Zonder effect, licht", gal_th_aus:"Zonder effect, donker", gal_sa_printemps:"Lente", gal_sa_ete:"Zomer", gal_sa_automne:"Herfst", gal_sa_hiver:"Winter",
   aide_title:"❓ Hulp & Gebruikershandleiding",
   aide_s1h:"🚙 Snel starten",
   aide_s1l1:"Open KarBu, registreer uw land en voeg uw eerste voertuig toe",
@@ -1956,7 +2065,7 @@ cl_v40_content:"▪ Adicionado o Diagnóstico OBD2 — bateria, motor, depósito
   cl_pt_date:"12 de novembro de 2026",cl_pt_p:"▪ Adicionados os preços oficiais dos combustíveis de Portugal, no KarBu e no KarBu Go",cl_42_date:"26 de novembro de 2026",cl_42_p:"▪ Página inicial redesenhada<br>▪ Registo de abastecimentos e carregamentos simplificado<br>▪ Histórico: detalhes do último abastecimento simplificados<br>▪ Gráficos: tabelas por data decrescente<br>▪ Definições reorganizadas, com adição e eliminação de veículos<br>▪ Melhorias visuais e correções",cl_43_date:"30 de novembro de 2026",cl_43_p:"<b>Só KarBu</b><br>▪ Novo Comparativo anual em Atividade: compare dois anos, todos os países ou só um, e veja quanto a sua condução lhe fez poupar<br>▪ Foto do comparativo num toque",cl_421_date:"30 de novembro de 2026",cl_50_date:"Em breve",cl_421_p:"▪ Consumo médio e preço médio do litro mais exatos<br>▪ Etiquetas mais claras: «Custo» e «Preço médio pago»<br>▪ Comparador de postos renovado: «Melhor escolha» e economia no cartão do posto<br>▪ Preços no mapa mais finos: menos sobreposições",
 cl_vxx_date:"2026",
 cl_vxx_p:"Suas sugestões — Atentos aos seus comentários e melhorias.",
-  gal_title:"📱 Capturas de tela",
+  gal_title:"📱 Capturas de tela", gal_f_intro:"Estas capturas mostram o KarBu; o KarBu Go é idêntico, exceto as funções marcadas «Só KarBu».", gal_tab_f:"Funcionalidades", gal_tab_t:"Temas", gal_clair:"☀️ Claro", gal_sombre:"🌙 Escuro", gal_seul:"Só KarBu", gal_f_accueil_h:"🏠 Início", gal_f_accueil_p:"Consumo, custo e autonomia num relance, com o posto mais barato e a poupança real num depósito cheio.", gal_f_liste_h:"📋 Preços dos postos", gal_f_liste_p:"Os postos à sua volta, ordenados por distância ou por preço, com o que ganha ou perde.", gal_f_carte_h:"🗺️ Mapa dos postos", gal_f_carte_p:"Todos os preços no mapa, com filtro por marca.", gal_f_comparateur_h:"⚖️ Comparador de postos", gal_f_comparateur_p:"Dois postos frente a frente: a partir de quantos litros o desvio compensa.", gal_f_voyage_h:"🌍 Modo Viagem", gal_f_voyage_p:"O seu trajeto, as paragens para abastecer previstas e os postos pelo caminho.", gal_f_graphiques_h:"📈 Gráficos", gal_f_graphiques_p:"Consumo e preços abastecimento a abastecimento: ▼ melhor, ▲ pior, uma cor por país.", gal_f_comparatif_h:"📊 Comparativo anual", gal_f_comparatif_p:"Um ano frente ao outro: quilómetros, litros, consumo e custo.", gal_f_parametres_h:"🔧 Veículo e manutenção", gal_f_parametres_p:"Revisão, inspeção, seguro: os lembretes chegam no momento certo.", gal_f_ajouter_h:"➕ Adicionar um abastecimento", gal_f_ajouter_p:"Data, quilómetros, litros e preço: o custo calcula-se sozinho. Abastecimento parcial, premium e nota disponíveis.", gal_f_historique_h:"🕓 Histórico", gal_f_historique_p:"Todos os seus abastecimentos e manutenções, com consumo e preço comparados com o abastecimento anterior.", gal_f_activite_h:"📋 Atividade", gal_f_activite_p:"Todas as suas estatísticas organizadas por tema: utilização, combustível, consumo, custo, manutenção. Diagnóstico do motor, bateria e turbo com um adaptador OBD2 Bluetooth, consoante o veículo.", gal_t_p:"Deslize para ver cada ecrã. Toque na imagem do centro para a ampliar.", gal_th_v:"Vidro", gal_th_vc:"Vidro claro", gal_th_vs:"Vidro escuro", gal_th_co:"Cometa", gal_th_te:"Terra", gal_th_ne:"Nebulosa", gal_th_ir:"Íris", gal_th_s1:"Estações 1", gal_th_s2:"Estações 2", gal_th_au:"Sem efeito", gal_th_auc:"Sem efeito, claro", gal_th_aus:"Sem efeito, escuro", gal_sa_printemps:"Primavera", gal_sa_ete:"Verão", gal_sa_automne:"Outono", gal_sa_hiver:"Inverno",
   aide_title:"❓ Ajuda e guia",
   aide_s1h:"🚙 Início rápido",
   aide_s1l1:"Abra o KarBu, registe o seu país e adicione o seu primeiro veículo",
@@ -2133,7 +2242,7 @@ cl_v40_content:"▪ OBD2診断を追加 — バッテリー、エンジン、燃
   cl_pt_date:"2026年11月12日",cl_pt_p:"▪ ポルトガルの公式燃料価格を追加（KarBuとKarBu Go）",cl_42_date:"2026年11月26日",cl_42_p:"▪ ホーム画面を刷新<br>▪ 給油・充電の入力を簡単に<br>▪ 履歴：前回の給油の詳細をシンプルに<br>▪ グラフ：表を日付の新しい順に表示<br>▪ 設定を整理し、車両の追加・削除を設定画面に<br>▪ デザインの改善と修正",cl_43_date:"2026年11月30日",cl_43_p:"<b>KarBuのみ</b><br>▪ アクティビティに年間比較を追加：2つの年を全ての国または1か国で比較し、運転の工夫による節約額を確認<br>▪ 比較結果をワンタップで画像保存",cl_421_date:"2026年11月30日",cl_50_date:"近日公開",cl_421_p:"▪ 平均燃費と平均リッター単価がより正確に<br>▪ 表示名をわかりやすく：「コスト」「平均支払単価」<br>▪ ステーション比較を刷新：「最適」と節約額をステーションのカードに表示<br>▪ 地図上の価格表示をよりスリムに：重なりを軽減",
 cl_vxx_date:"2026年",
 cl_vxx_p:"あなたの提案 — フィードバックに耳を傾けています。",
-  gal_title:"📱 スクリーンショット",
+  gal_title:"📱 スクリーンショット", gal_f_intro:"このスクリーンショットはKarBuです。KarBu Goも同じですが、「KarBuのみ」と表示された機能は含まれません。", gal_tab_f:"機能", gal_tab_t:"テーマ", gal_clair:"☀️ ライト", gal_sombre:"🌙 ダーク", gal_seul:"KarBuのみ", gal_f_accueil_h:"🏠 ホーム", gal_f_accueil_p:"燃費・コスト・航続距離がひと目でわかり、最安スタンドと満タン1回分の実際の節約額も表示。", gal_f_liste_h:"📋 スタンド価格", gal_f_liste_p:"周辺のスタンドを距離順・価格順に表示し、得か損かもわかります。", gal_f_carte_h:"🗺️ スタンドマップ", gal_f_carte_p:"すべての価格を地図上に表示。ブランドで絞り込めます。", gal_f_comparateur_h:"⚖️ スタンド比較", gal_f_comparateur_p:"2つのスタンドを比較：何リットルから寄り道が得になるか。", gal_f_voyage_h:"🌍 旅行モード", gal_f_voyage_p:"ルート、予定の給油ポイント、道中のスタンド。", gal_f_graphiques_h:"📈 グラフ", gal_f_graphiques_p:"給油ごとの燃費と価格：▼ ベスト、▲ ワースト、国ごとに色分け。", gal_f_comparatif_h:"📊 年間比較", gal_f_comparatif_p:"年ごとの比較：走行距離、給油量、燃費、コスト。", gal_f_parametres_h:"🔧 車両とメンテナンス", gal_f_parametres_p:"点検・車検・保険：ちょうどよいタイミングでお知らせ。", gal_f_ajouter_h:"➕ 給油を記録", gal_f_ajouter_p:"日付・走行距離・給油量・単価を入力すると金額は自動計算。部分給油、プレミアム、メモにも対応。", gal_f_historique_h:"🕓 履歴", gal_f_historique_p:"すべての給油とメンテナンスを、前回給油との燃費・価格比較つきで。", gal_f_activite_h:"📋 アクティビティ", gal_f_activite_p:"利用状況・燃料・燃費・コスト・メンテナンスなど、統計をテーマ別に表示。Bluetooth OBD2アダプターでエンジン・バッテリー・ターボの診断も（車種による）。", gal_t_p:"スワイプして各画面を表示。中央の画像をタップすると拡大します。", gal_th_v:"ガラス", gal_th_vc:"ガラス（ライト）", gal_th_vs:"ガラス（ダーク）", gal_th_co:"彗星", gal_th_te:"地球", gal_th_ne:"星雲", gal_th_ir:"アイリス", gal_th_s1:"季節 1", gal_th_s2:"季節 2", gal_th_au:"エフェクトなし", gal_th_auc:"エフェクトなし（ライト）", gal_th_aus:"エフェクトなし（ダーク）", gal_sa_printemps:"春", gal_sa_ete:"夏", gal_sa_automne:"秋", gal_sa_hiver:"冬",
   aide_title:"❓ ヘルプ＆ガイド",
   aide_s1h:"🚙 クイックスタート",
   aide_s1l1:"KarBuを開き、国を登録して最初の車両を追加",
@@ -2305,7 +2414,7 @@ cl_v40_content:"▪ OBD2 진단 추가 — 배터리, 엔진, 연료 탱크, 터
   cl_pt_date:"2026년 11월 12일",cl_pt_p:"▪ 포르투갈 공식 연료 가격 추가 (KarBu 및 KarBu Go)",cl_42_date:"2026년 11월 26일",cl_42_p:"▪ 홈 화면 새 디자인<br>▪ 주유·충전 입력 간소화<br>▪ 기록: 최근 주유 상세 간소화<br>▪ 그래프: 표를 최신 날짜순으로 정렬<br>▪ 설정 재구성, 차량 추가·삭제를 설정에서<br>▪ 디자인 개선 및 수정",cl_43_date:"2026년 11월 30일",cl_43_p:"<b>KarBu 전용</b><br>▪ 활동에 연간 비교 추가: 두 해를 모든 국가 또는 한 국가 기준으로 비교하고 운전 습관으로 절약한 금액 확인<br>▪ 비교 결과를 한 번에 사진으로 저장",cl_421_date:"2026년 11월 30일",cl_50_date:"곧 출시",cl_421_p:"▪ 더 정확한 평균 연비와 평균 리터당 가격<br>▪ 더 명확한 이름: ‘비용’, ‘평균 결제 단가’<br>▪ 주유소 비교 개편: ‘최선의 선택’과 절약 금액을 주유소 카드에 표시<br>▪ 지도 위 가격 표시가 더 얇아짐: 겹침 감소",
 cl_vxx_date:"2026년",
 cl_vxx_p:"여러분의 제안 — 피드백에 귀 기울이겠습니다.",
-  gal_title:"📱 스크린샷",
+  gal_title:"📱 스크린샷", gal_f_intro:"이 화면은 KarBu입니다. KarBu Go도 동일하며, 'KarBu 전용'으로 표시된 기능만 제외됩니다.", gal_tab_f:"기능", gal_tab_t:"테마", gal_clair:"☀️ 라이트", gal_sombre:"🌙 다크", gal_seul:"KarBu 전용", gal_f_accueil_h:"🏠 홈", gal_f_accueil_p:"연비, 비용, 주행 가능 거리를 한눈에. 가장 저렴한 주유소와 가득 주유 시 실제 절약 금액까지.", gal_f_liste_h:"📋 주유소 가격", gal_f_liste_p:"주변 주유소를 거리순 또는 가격순으로, 이득과 손해까지 함께 보여 줍니다.", gal_f_carte_h:"🗺️ 주유소 지도", gal_f_carte_p:"모든 가격을 지도에서, 브랜드 필터와 함께.", gal_f_comparateur_h:"⚖️ 주유소 비교", gal_f_comparateur_p:"두 주유소를 나란히: 몇 리터부터 우회가 이득인지.", gal_f_voyage_h:"🌍 여행 모드", gal_f_voyage_p:"경로, 예정된 주유 지점, 가는 길의 주유소.", gal_f_graphiques_h:"📈 그래프", gal_f_graphiques_p:"주유할 때마다의 연비와 가격: ▼ 최고, ▲ 최저, 국가별 색상.", gal_f_comparatif_h:"📊 연간 비교", gal_f_comparatif_p:"한 해와 다른 해를 비교: 주행 거리, 리터, 연비, 비용.", gal_f_parametres_h:"🔧 차량 및 정비", gal_f_parametres_p:"정비, 정기 검사, 보험: 딱 맞는 때에 알려 드립니다.", gal_f_ajouter_h:"➕ 주유 추가", gal_f_ajouter_p:"날짜, 주행 거리, 리터, 가격: 금액은 자동 계산. 부분 주유, 프리미엄, 메모 지원.", gal_f_historique_h:"🕓 기록", gal_f_historique_p:"모든 주유와 정비를 이전 주유 대비 연비·가격 비교와 함께.", gal_f_activite_h:"📋 활동", gal_f_activite_p:"이용, 연료, 연비, 비용, 정비 등 모든 통계를 주제별로. 블루투스 OBD2 어댑터로 엔진·배터리·터보 진단 가능(차량에 따라 다름).", gal_t_p:"밀어서 각 화면을 보세요. 가운데 이미지를 누르면 크게 볼 수 있습니다.", gal_th_v:"글래스", gal_th_vc:"글래스 라이트", gal_th_vs:"글래스 다크", gal_th_co:"혜성", gal_th_te:"지구", gal_th_ne:"성운", gal_th_ir:"아이리스", gal_th_s1:"계절 1", gal_th_s2:"계절 2", gal_th_au:"효과 없음", gal_th_auc:"효과 없음 라이트", gal_th_aus:"효과 없음 다크", gal_sa_printemps:"봄", gal_sa_ete:"여름", gal_sa_automne:"가을", gal_sa_hiver:"겨울",
   aide_title:"❓ 도움말 & 가이드",
   aide_s1h:"🚙 빠른 시작",
   aide_s1l1:"KarBu를 열고 국가를 등록한 후 첫 차량을 추가하세요",
@@ -2477,7 +2586,7 @@ cl_v40_content:"▪ OBD2 Tanılama eklendi — akü, motor, yakıt deposu ve tur
   cl_pt_date:"12 Kasım 2026",cl_pt_p:"▪ Portekiz resmi akaryakıt fiyatları eklendi (KarBu ve KarBu Go)",cl_42_date:"26 Kasım 2026",cl_42_p:"▪ Yenilenen ana sayfa<br>▪ Yakıt ve şarj girişi kolaylaştırıldı<br>▪ Geçmiş: son yakıt alımı detayları sadeleştirildi<br>▪ Grafikler: tablolar tarihe göre yeniden eskiye<br>▪ Ayarlar yeniden düzenlendi, araç ekleme ve silme dahil<br>▪ Görsel iyileştirmeler ve düzeltmeler",cl_43_date:"30 Kasım 2026",cl_43_p:"<b>Yalnızca KarBu</b><br>▪ Aktivite'de yeni yıllık karşılaştırma: iki yılı tüm ülkeler veya tek ülke için karşılaştırın, sürüş tarzınızın sağladığı tasarrufu görün<br>▪ Karşılaştırmanın fotoğrafı tek dokunuşla",cl_421_date:"30 Kasım 2026",cl_50_date:"Çok yakında",cl_421_p:"▪ Daha doğru ortalama tüketim ve ortalama litre fiyatı<br>▪ Daha net etiketler: ‘Maliyet’ ve ‘Ort. ödenen fiyat’<br>▪ Yenilenen istasyon karşılaştırması: “En iyi seçim” ve tasarruf istasyon kartında<br>▪ Haritadaki fiyatlar daha ince: daha az üst üste binme",
 cl_vxx_date:"2026",
 cl_vxx_p:"Önerileriniz — Geri bildirimlerinizi dinliyoruz.",
-  gal_title:"📱 Ekran Görüntüleri",
+  gal_title:"📱 Ekran Görüntüleri", gal_f_intro:"Bu ekran görüntüleri KarBu'yu gösterir; KarBu Go aynıdır, yalnızca “Yalnızca KarBu” olarak işaretlenen özellikler hariç.", gal_tab_f:"Özellikler", gal_tab_t:"Temalar", gal_clair:"☀️ Açık", gal_sombre:"🌙 Koyu", gal_seul:"Yalnızca KarBu", gal_f_accueil_h:"🏠 Ana sayfa", gal_f_accueil_p:"Tüketim, maliyet ve menzil bir bakışta; en ucuz istasyon ve bir depoda gerçek tasarruf ile.", gal_f_liste_h:"📋 İstasyon fiyatları", gal_f_liste_p:"Çevrenizdeki istasyonlar, mesafeye veya fiyata göre sıralı; kazancınız ya da kaybınızla.", gal_f_carte_h:"🗺️ İstasyon haritası", gal_f_carte_p:"Tüm fiyatlar haritada, marka filtresiyle.", gal_f_comparateur_h:"⚖️ İstasyon karşılaştırma", gal_f_comparateur_p:"İki istasyon yan yana: kaç litreden itibaren sapma kârlı.", gal_f_voyage_h:"🌍 Seyahat modu", gal_f_voyage_p:"Rotanız, planlanan yakıt molaları ve yol üzerindeki istasyonlar.", gal_f_graphiques_h:"📈 Grafikler", gal_f_graphiques_p:"Dolum dolum tüketim ve fiyatlar: ▼ en iyi, ▲ en kötü, her ülkeye bir renk.", gal_f_comparatif_h:"📊 Yıllık karşılaştırma", gal_f_comparatif_p:"Bir yıl diğerine karşı: kilometre, litre, tüketim ve maliyet.", gal_f_parametres_h:"🔧 Araç ve bakım", gal_f_parametres_p:"Bakım, muayene, sigorta: hatırlatmalar tam zamanında.", gal_f_ajouter_h:"➕ Dolum ekle", gal_f_ajouter_p:"Tarih, kilometre, litre ve fiyat: tutar kendiliğinden hesaplanır. Kısmi dolum, premium ve not mümkün.", gal_f_historique_h:"🕓 Geçmiş", gal_f_historique_p:"Tüm dolumlarınız ve bakımlarınız; tüketim ve fiyat bir önceki dolumla karşılaştırmalı.", gal_f_activite_h:"📋 Etkinlik", gal_f_activite_p:"Tüm istatistikleriniz konuya göre: kullanım, yakıt, tüketim, maliyet, bakım. Bluetooth OBD2 adaptörüyle motor, akü ve turbo teşhisi (araca göre).", gal_t_p:"Her ekranı görmek için kaydırın. Büyütmek için ortadaki görsele dokunun.", gal_th_v:"Cam", gal_th_vc:"Açık Cam", gal_th_vs:"Koyu Cam", gal_th_co:"Kuyruklu yıldız", gal_th_te:"Dünya", gal_th_ne:"Bulutsu", gal_th_ir:"İris", gal_th_s1:"Mevsimler 1", gal_th_s2:"Mevsimler 2", gal_th_au:"Efektsiz", gal_th_auc:"Efektsiz, açık", gal_th_aus:"Efektsiz, koyu", gal_sa_printemps:"İlkbahar", gal_sa_ete:"Yaz", gal_sa_automne:"Sonbahar", gal_sa_hiver:"Kış",
   aide_title:"❓ Yardım & Kılavuz",
   aide_s1h:"🚙 Hızlı başlangıç",
   aide_s1l1:"KarBu'yu açın, ülkenizi kaydedin ve ilk aracınızı ekleyin",
